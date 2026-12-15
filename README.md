@@ -66,7 +66,7 @@
 
 FaxDash provides an online fax service that lets users send and receive faxes via web, mobile apps, email, or AI assistants. Users can purchase fax numbers, buy credits at $0.07 per page, or subscribe for monthly plans starting at $3.99. The platform supports scanning, enhancing, signing documents, and integrates with AI tools for automated fax handling. It offers a REST API for programmatic fax sending, inbox management, contacts, credit balance, and audit logs, enabling developers to embed fax capabilities into applications.
 
-**Areas:** Fax · Communication · API · SaaS · Mobile
+**Areas:** Fax · Communications · Software-as-a-Service · Mobile · Online Fax · Fax Service · HIPAA Compliance · API
 
 ## FaxDash on APIs.io
 
@@ -110,12 +110,13 @@ Spectral rulesets for the provider's contracts.
 
 - [FaxDash API Rules](https://apis.io/rules/faxdash-io/faxdash-io-rules/)
 
-#### Security (3)
+#### Security (4)
 
 Authentication, trust centre, and vulnerability disclosure.
 
 - [FaxDash Authentication](https://apis.io/security/faxdash-io/faxdash-io-authentication/)
 - [FaxDash Domain Security](https://apis.io/security/faxdash-io/faxdash-io-domain-security/)
+- [FaxDash Trust Center](https://apis.io/security/faxdash-io/faxdash-io-trust-center/)
 - [FaxDash Vulnerability Disclosure](https://apis.io/security/faxdash-io/faxdash-io-vulnerability-disclosure/)
 
 #### Plans and pricing (1)
@@ -135,12 +136,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Support](https://faxdash.io/help/)
 - [Changelog](https://faxdash.io/changelog/)
 - [Blog](https://faxdash.io/blog/)
+- [Compliance](https://faxdash.io/trust)
 - [Terms of service](https://faxdash.io/terms/)
 - [Privacy policy](https://faxdash.io/privacy/)
 
 ## API Evangelist rating
 
-**Kin Score 59.9** — strong · rubric 0.34.0 · scored 2026-12-09
+**Kin Score 64.7** — strong · rubric 0.30.0 · scored 2026-12-15
 
 | Facet | Score |
 |---|---|
@@ -148,10 +150,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Contract quality | 64.9 |
 | Contract governance | 79.1 |
 | Operational transparency | 31.0 |
-| Developer ergonomics | 48.8 |
-| Access clarity | 48.5 |
+| Developer ergonomics | 56.4 |
+| Access clarity | 61.3 |
 
-**Agent readiness 39.3** — agent-ready (gated down from agent-native)
+**Agent readiness 42.5** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -165,7 +167,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | OpenAPI Examples | — |
 | Rate Limit Signal | — |
 | Event Surface Described | verified |
-| Agent Skills | — |
+| Agent Skills | unknown |
 | Well Known Catalog | — |
 | Consent Identity | — |
 | Agent Card | — |
@@ -181,10 +183,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Dns Aid Index | na |
 | Markdown Negotiation | na |
 | Unattended Agent Grants | na |
-| Oss Agent Tooling | na |
-| Cli | na |
 
-**Regulatory alignment 30.4** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 35.3** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/faxdash-io/](https://apis.io/providers/faxdash-io/).
 
