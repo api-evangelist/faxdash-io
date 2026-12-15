@@ -66,16 +66,23 @@
 
 FaxDash provides an online fax service that lets users send and receive faxes via web, mobile apps, email, or AI assistants. Users can purchase fax numbers, buy credits at $0.07 per page, or subscribe for monthly plans starting at $3.99. The platform supports scanning, enhancing, signing documents, and integrates with AI tools for automated fax handling. It offers a REST API for programmatic fax sending, inbox management, contacts, credit balance, and audit logs, enabling developers to embed fax capabilities into applications.
 
-**Areas:** Fax · Communications · Software-as-a-Service · Mobile · Online Fax · Fax Service · HIPAA Compliance · API
+**Areas:** Fax · Communications · Software-as-a-Service · Mobile · Online Fax · Fax Service · HIPAA · API · AI Summaries
 
 ## FaxDash on APIs.io
 
 Everything profiled for FaxDash is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/faxdash-io/](https://apis.io/providers/faxdash-io/)** — or go straight to one of the APIs or properties below.
 
-### APIs (2)
+### APIs (9)
 
 - [FaxDash API](https://apis.io/apis/faxdash-io/faxdash-api/) — REST API for sending, receiving, and managing faxes, contacts, numbers, and webhooks.
-- [FaxDash API API](https://apis.io/apis/faxdash-io/faxdash-api-api/) — The FaxDash REST API sends faxes and reads your fax history, inbox, contacts, credits, numbers and audit log, and manages your webhook endpoints. It is the…
+- [FaxDash Audit API](https://apis.io/apis/faxdash-io/faxdash-io-audit-api/) — The Audit API from FaxDash, for audit.
+- [FaxDash Contacts API](https://apis.io/apis/faxdash-io/faxdash-io-contacts-api/) — The Contacts API from FaxDash, for contacts.
+- [FaxDash Credits API](https://apis.io/apis/faxdash-io/faxdash-io-credits-api/) — The Credits API from FaxDash, for credits.
+- [FaxDash Documents API](https://apis.io/apis/faxdash-io/faxdash-io-documents-api/) — The Documents API from FaxDash, for documents.
+- [FaxDash Faxes API](https://apis.io/apis/faxdash-io/faxdash-io-faxes-api/) — The Faxes API from FaxDash, for faxes.
+- [FaxDash Inbox API](https://apis.io/apis/faxdash-io/faxdash-io-inbox-api/) — The Inbox API from FaxDash, for inbox.
+- [FaxDash Numbers API](https://apis.io/apis/faxdash-io/faxdash-io-numbers-api/) — The Numbers API from FaxDash, for numbers.
+- [FaxDash Webhooks API](https://apis.io/apis/faxdash-io/faxdash-io-webhooks-api/) — The Webhooks API from FaxDash, for webhooks.
 
 ### Published properties
 
@@ -86,6 +93,12 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 Event-driven and webhook contracts.
 
 - [Faxdash Io Webhooks](https://apis.io/asyncapis/faxdash-io/faxdash-io-webhooks/)
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [FaxDash Agentic Access](https://apis.io/agentic-access/faxdash-io/faxdash-io-agentic-access/)
 
 #### JSON Schema (6)
 
@@ -142,33 +155,33 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 64.7** — strong · rubric 0.30.0 · scored 2026-12-15
+**Kin Score 66.2** — strong · rubric 0.27.0 · scored 2026-12-15
 
 | Facet | Score |
 |---|---|
-| Discoverability | 83.9 |
+| Discoverability | 66.1 |
 | Contract quality | 64.9 |
 | Contract governance | 79.1 |
-| Operational transparency | 31.0 |
+| Operational transparency | 34.2 |
 | Developer ergonomics | 56.4 |
-| Access clarity | 61.3 |
+| Access clarity | 75.8 |
 
-**Agent readiness 42.5** — agent-ready (gated down from agent-native)
+**Agent readiness 69.2** — agent-native
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
-| Agentic Access | — |
+| Agentic Access | unknown |
 | Reversibility Documented | — |
 | MCP Server | documented (partial credit) |
 | Auth Clarity | served (partial credit) |
-| Idempotency | derived (partial credit) |
-| Error Semantics | derived (partial credit) |
-| OpenAPI Examples | — |
-| Rate Limit Signal | — |
-| Event Surface Described | verified |
+| Idempotency | verified |
+| Error Semantics | verified |
+| OpenAPI Examples | partial |
+| Rate Limit Signal | verified |
+| Event Surface Described | unknown |
 | Agent Skills | unknown |
-| Well Known Catalog | — |
+| Well Known Catalog | yes |
 | Consent Identity | — |
 | Agent Card | — |
 | Dry Run Mode | — |
@@ -176,13 +189,9 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | verified |
 | Dynamic Client Registration | yes |
 | Agentic Commerce | — |
-| Pagination Ratio | na |
-| Operation Distinctiveness | na |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
 | MCP Tool Quality | na |
-| Onboarding Descriptor | — |
-| Dns Aid Index | na |
-| Markdown Negotiation | na |
-| Unattended Agent Grants | na |
 
 **Regulatory alignment 35.3** — Horizontal (data, software, accessibility, platform)
 
